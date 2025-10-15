@@ -1,0 +1,14 @@
+/home/littchen/Documents/velpTEC/C#/Übungen und Projekte/StimmungsChecker/bin/Debug/net8.0/StimmungsChecker
+/home/littchen/Documents/velpTEC/C#/Übungen und Projekte/StimmungsChecker/bin/Debug/net8.0/StimmungsChecker.deps.json
+/home/littchen/Documents/velpTEC/C#/Übungen und Projekte/StimmungsChecker/bin/Debug/net8.0/StimmungsChecker.runtimeconfig.json
+/home/littchen/Documents/velpTEC/C#/Übungen und Projekte/StimmungsChecker/bin/Debug/net8.0/StimmungsChecker.dll
+/home/littchen/Documents/velpTEC/C#/Übungen und Projekte/StimmungsChecker/bin/Debug/net8.0/StimmungsChecker.pdb
+/home/littchen/Documents/velpTEC/C#/Übungen und Projekte/StimmungsChecker/obj/Debug/net8.0/StimmungsChecker.GeneratedMSBuildEditorConfig.editorconfig
+/home/littchen/Documents/velpTEC/C#/Übungen und Projekte/StimmungsChecker/obj/Debug/net8.0/StimmungsChecker.AssemblyInfoInputs.cache
+/home/littchen/Documents/velpTEC/C#/Übungen und Projekte/StimmungsChecker/obj/Debug/net8.0/StimmungsChecker.AssemblyInfo.cs
+/home/littchen/Documents/velpTEC/C#/Übungen und Projekte/StimmungsChecker/obj/Debug/net8.0/StimmungsChecker.csproj.CoreCompileInputs.cache
+/home/littchen/Documents/velpTEC/C#/Übungen und Projekte/StimmungsChecker/obj/Debug/net8.0/StimmungsChecker.dll
+/home/littchen/Documents/velpTEC/C#/Übungen und Projekte/StimmungsChecker/obj/Debug/net8.0/refint/StimmungsChecker.dll
+/home/littchen/Documents/velpTEC/C#/Übungen und Projekte/StimmungsChecker/obj/Debug/net8.0/StimmungsChecker.pdb
+/home/littchen/Documents/velpTEC/C#/Übungen und Projekte/StimmungsChecker/obj/Debug/net8.0/StimmungsChecker.genruntimeconfig.cache
+/home/littchen/Documents/velpTEC/C#/Übungen und Projekte/StimmungsChecker/obj/Debug/net8.0/ref/StimmungsChecker.dll
